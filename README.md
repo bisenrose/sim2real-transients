@@ -1,9 +1,13 @@
-# Transferring photometric transient classifiers from simulations to real surveys
+# Lost in Rescaling: label-free corrections and SHAP under simulation-to-real shift
 
 Code, configurations, pre-registrations, tables and figures for the paper:
 
-> R. S. Bisen & L. Shree, *Transferring photometric transient classifiers from simulations to real
-> surveys: When do label-free corrections work?* (submitted to Astronomy & Astrophysics)
+> R. S. Bisen & L. Shree, *Lost in Rescaling: Label-Free Corrections and SHAP Under Simulation-to-Real
+> Shift.* Accepted at ISDIA 2027 (Springer).
+> [Accepted manuscript (PDF)](https://bisenrose.github.io/papers/lost_in_rescaling_isdia2027_accepted_manuscript.pdf)
+
+An earlier sole-authored version was accepted for a poster at ADASS XXXVI, then withdrawn to extend into
+the full paper.
 
 Classifiers are trained on the PLAsTiCC simulation and evaluated on three real spectroscopic samples
 (DES-SN 5-year, ZTF Bright Transient Survey, YSE DR1). Every experiment is a JSON config run by one
@@ -72,11 +76,11 @@ IDs (CT, TF, X and SA).
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be updated on publication):
+If you use this code, please cite the paper (page numbers and DOI to be added on publication):
 
 ```
-Bisen, R. S., & Shree, L. Transferring photometric transient classifiers from simulations to real
-surveys: When do label-free corrections work? Submitted to Astronomy & Astrophysics.
+Bisen, R. S., & Shree, L. (2027). Lost in Rescaling: Label-Free Corrections and SHAP Under
+Simulation-to-Real Shift. In Proceedings of ISDIA 2027. Springer.
 ```
 
 ## License
